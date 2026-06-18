@@ -1,0 +1,58 @@
+{
+  "basic": {
+    "name": "Jane Developer",
+    "current_role": "Senior Software Engineer",
+    "current_company": "Acme Corp",
+    "location": "Remote",
+    "availability": "Open to new roles",
+    "bio": "Senior software engineer with 6+ years building web applications. Specializes in frontend architecture and developer tooling.",
+    "preferred_stack": ["React", "TypeScript", "Node.js"],
+    "links": {
+      "github": "https://github.com/janedeveloper",
+      "linkedin": "https://linkedin.com/in/janedeveloper",
+      "portfolio": "https://janedeveloper.dev",
+      "email": "jane@example.com"
+    }
+  },
+  "experience": [
+    {
+      "company": "Acme Corp",
+      "role": "Senior Software Engineer",
+      "start_date": "2021-03",
+      "end_date": null,
+      "description": "Lead frontend engineer on the core product. Own architecture and mentor junior engineers.",
+      "achievements": [
+        "Cut initial load time by 35% via code splitting",
+        "Introduced a shared component library used across 4 teams"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "State University",
+      "degree": "B.Sc. Computer Science",
+      "start_date": "2014",
+      "end_date": "2018",
+      "details": "Focus on distributed systems and human-computer interaction."
+    }
+  ],
+  "projects": [
+    {
+      "name": "Example Project",
+      "description": "An open-source tool that does something useful.",
+      "tech_stack": ["TypeScript", "Node.js"],
+      "problem_solved": "Describe the problem this project addresses.",
+      "your_role": "What you specifically built and owned.",
+      "links": { "github": "https://github.com/janedeveloper/example", "live": "" },
+      "is_featured": true
+    }
+  ],
+  "skills": [
+    { "name": "React", "category": "Frontend", "proficiency": "Expert" },
+    { "name": "TypeScript", "category": "Languages", "proficiency": "Expert" },
+    { "name": "Node.js", "category": "Backend", "proficiency": "Proficient" }
+  ],
+  "certifications": [
+    { "name": "Example Certification", "issuer": "Some Authority", "issued": "2023-01" }
+  ]
+}

@@ -1,0 +1,15 @@
+# Deployable whoami MCP — Streamable-HTTP server (long-running).
+# `docker compose up` serves MCP at http://localhost:8080/mcp.
+services:
+  whoami-mcp:
+    build: .
+    image: whoami-mcp
+    ports:
+      - "8080:8080"
+    environment:
+      - PORT=8080
+      - PROFILE_PATH=/app/profile.json
+    volumes:
+      # Mount your own profile (optional — image ships the example by default):
+      - ./data/profile.json:/app/profile.json:ro
+    restart: unless-stopped

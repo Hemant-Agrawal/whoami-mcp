@@ -1,0 +1,43 @@
+{
+  "name": "whoami-mcp",
+  "version": "1.0.0",
+  "description": "Run your professional profile as live MCP tools — let any AI answer questions about you from real data. Library + local stdio server + deployable Streamable-HTTP server, in one package.",
+  "license": "MIT",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
+    },
+    "./http": {
+      "types": "./dist/http.d.ts",
+      "import": "./dist/http.js",
+      "default": "./dist/http.js"
+    }
+  },
+  "bin": {
+    "whoami-stdio": "dist/stdio.js",
+    "whoami-http": "dist/http-server.js"
+  },
+  "files": ["dist"],
+  "keywords": ["mcp", "model-context-protocol", "profile", "resume", "about-me", "claude", "ai"],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start:http": "node dist/http-server.js",
+    "start:stdio": "node dist/stdio.js",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.26.0",
+    "mcp-handler": "^1.1.0",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  }
+}
