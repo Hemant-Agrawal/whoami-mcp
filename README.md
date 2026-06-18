@@ -8,6 +8,38 @@ One package, three ways to use it:
 - **Local (stdio)** — `npx whoami-mcp` for Claude Desktop.
 - **Deployable (HTTP)** — a stateless Streamable-HTTP server you can host (Docker-ready).
 
+## Install
+
+One click — pick your client:
+
+[![Add to Cursor](https://img.shields.io/badge/Add%20to-Cursor-000?style=for-the-badge&logo=cursor)](cursor://anysphere.cursor-deeplink/mcp/install?name=whoami&config=eyJjb21tYW5kIjoibnB4IiwiYXJncyI6WyIteSIsIndob2FtaS1tY3AiLCJ3aG9hbWktc3RkaW8iXSwiZW52Ijp7IlBST0ZJTEVfUEFUSCI6Ii9hYnMvcGF0aC90by9wcm9maWxlLmpzb24ifX0=)
+[![Add to VS Code](https://img.shields.io/badge/Add%20to-VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode)](https://insiders.vscode.dev/redirect/mcp/install?name=whoami&config=%7B%22command%22%3A%20%22npx%22%2C%22args%22%3A%20%5B%22-y%22%2C%20%22whoami-mcp%22%2C%20%22whoami-stdio%22%5D%2C%22env%22%3A%20%7B%22PROFILE_PATH%22%3A%20%22%24%7Binput%3AprofilePath%7D%22%7D%7D)
+
+Or follow a per-client guide:
+
+| Client | Guide |
+|---|---|
+| Cursor | [installation/install-cursor.md](installation/install-cursor.md) |
+| Claude Desktop | [installation/install-claude-desktop.md](installation/install-claude-desktop.md) |
+| Claude Code | [installation/install-claude-code.md](installation/install-claude-code.md) |
+| VS Code (Copilot) | [installation/install-vscode.md](installation/install-vscode.md) |
+| Windsurf | [installation/install-windsurf.md](installation/install-windsurf.md) |
+| Remote / HTTP deploy | [installation/install-http.md](installation/install-http.md) |
+
+After install, point the server at [your profile](#your-profile).
+
+## Contents
+
+- [Install](#install)
+- [Tools](#tools)
+- [Chat (optional)](#chat-optional)
+- [Your profile](#your-profile)
+- [Local (stdio) — Claude Desktop](#local-stdio--claude-desktop)
+- [Deploy (Streamable HTTP)](#deploy-streamable-http)
+- [Build on the library](#build-on-the-library)
+- [Layout](#layout)
+- [License](#license)
+
 ## Tools
 
 | Tool | Returns |
@@ -72,6 +104,8 @@ Point a server at it however suits your deploy (precedence top to bottom):
 
 From a clone instead: `npm install && npm run build`, then point `command`/`args` at `node /abs/path/to/dist/stdio.js`.
 
+> Other clients: [Cursor](installation/install-cursor.md) · [Claude Code](installation/install-claude-code.md) · [VS Code](installation/install-vscode.md) · [Windsurf](installation/install-windsurf.md).
+
 ## Deploy (Streamable HTTP)
 
 A long-running, stateless HTTP server — host it anywhere that runs a container.
@@ -94,6 +128,8 @@ Connect an MCP client to the endpoint:
 ```
 
 Health check: `GET /health` → `{"status":"ok"}`.
+
+> Full deploy + remote-client guide: [installation/install-http.md](installation/install-http.md).
 
 ## Build on the library
 
