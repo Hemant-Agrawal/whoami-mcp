@@ -2,7 +2,7 @@
 
 Needs GitHub Copilot with MCP / agent mode enabled (VS Code 1.102+).
 
-[![Add to VS Code](https://img.shields.io/badge/Add%20to-VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode)](https://insiders.vscode.dev/redirect/mcp/install?name=whoami&config=%7B%22command%22%3A%20%22npx%22%2C%22args%22%3A%20%5B%22-y%22%2C%20%22whoami-mcp%22%2C%20%22whoami-stdio%22%5D%2C%22env%22%3A%20%7B%22PROFILE_PATH%22%3A%20%22%24%7Binput%3AprofilePath%7D%22%7D%7D)
+[![Add to VS Code](https://img.shields.io/badge/Add%20to-VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode)](https://insiders.vscode.dev/redirect/mcp/install?name=whoami&config=%7B%22command%22%3A%20%22npx%22%2C%22args%22%3A%20%5B%22-y%22%2C%20%22whoami-mcp%22%5D%2C%22env%22%3A%20%7B%22PROFILE_PATH%22%3A%20%22%24%7Binput%3AprofilePath%7D%22%7D%7D)
 
 The button prompts for your profile path, then writes the server to your user `mcp.json`.
 
@@ -20,7 +20,7 @@ Command Palette → `MCP: Open User Configuration` (global) or add `.vscode/mcp.
     "whoami": {
       "type": "stdio",
       "command": "npx",
-      "args": ["-y", "whoami-mcp", "whoami-stdio"],
+      "args": ["-y", "whoami-mcp"],
       "env": { "PROFILE_PATH": "/abs/path/to/your/profile.json" }
     }
   }

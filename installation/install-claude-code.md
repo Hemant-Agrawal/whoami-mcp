@@ -7,7 +7,7 @@ One command — no file editing.
 ```bash
 claude mcp add whoami \
   --env PROFILE_PATH=/abs/path/to/your/profile.json \
-  -- npx -y whoami-mcp whoami-stdio
+  -- npx -y whoami-mcp
 ```
 
 Scope flags: add `-s user` for all projects, `-s project` to share via `.mcp.json` (default is local to the current project).

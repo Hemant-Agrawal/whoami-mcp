@@ -16,7 +16,7 @@ Or: `Claude` → `Settings` → `Developer` → `Edit Config`.
   "mcpServers": {
     "whoami": {
       "command": "npx",
-      "args": ["-y", "whoami-mcp", "whoami-stdio"],
+      "args": ["-y", "whoami-mcp"],
       "env": { "PROFILE_PATH": "/abs/path/to/your/profile.json" }
     }
   }

@@ -1,6 +1,6 @@
 # Install in Cursor
 
-[![Add to Cursor](https://img.shields.io/badge/Add%20to-Cursor-000?style=for-the-badge&logo=cursor)](cursor://anysphere.cursor-deeplink/mcp/install?name=whoami&config=eyJjb21tYW5kIjoibnB4IiwiYXJncyI6WyIteSIsIndob2FtaS1tY3AiLCJ3aG9hbWktc3RkaW8iXSwiZW52Ijp7IlBST0ZJTEVfUEFUSCI6Ii9hYnMvcGF0aC90by9wcm9maWxlLmpzb24ifX0=)
+[![Add to Cursor](https://img.shields.io/badge/Add%20to-Cursor-000?style=for-the-badge&logo=cursor)](cursor://anysphere.cursor-deeplink/mcp/install?name=whoami&config=eyJjb21tYW5kIjoibnB4IiwiYXJncyI6WyIteSIsIndob2FtaS1tY3AiXSwiZW52Ijp7IlBST0ZJTEVfUEFUSCI6Ii9hYnMvcGF0aC90by9wcm9maWxlLmpzb24ifX0=)
 
 > The button opens Cursor and pre-fills the server config. Edit `PROFILE_PATH` after install (see [step 3](#3-point-it-at-your-profile)).
 
@@ -17,7 +17,7 @@
   "mcpServers": {
     "whoami": {
       "command": "npx",
-      "args": ["-y", "whoami-mcp", "whoami-stdio"],
+      "args": ["-y", "whoami-mcp"],
       "env": { "PROFILE_PATH": "/abs/path/to/your/profile.json" }
     }
   }

@@ -1,6 +1,6 @@
 {
   "name": "whoami-mcp",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Run your professional profile as live MCP tools — let any AI answer questions about you from real data. Library + local stdio server + deployable Streamable-HTTP server, in one package.",
   "license": "MIT",
   "type": "module",
@@ -19,6 +19,7 @@
     }
   },
   "bin": {
+    "whoami-mcp": "dist/stdio.js",
     "whoami-stdio": "dist/stdio.js",
     "whoami-http": "dist/http-server.js"
   },
